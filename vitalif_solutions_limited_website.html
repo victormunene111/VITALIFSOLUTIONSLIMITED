@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VITALIF SOLUTIONS LIMITED</title>
+  <meta name="description" content="Local dealers in ETR machines, Android POS, thermal rolls, printers, laptops, accessories. Nairobi - Moi Avenue.">
+  <!-- Performance best-practices: minimal CSS, preconnect if external, images lazy-loaded -->
+  <style>
+    /* Inline critical CSS (small, fast) */
+    :root{--accent:#0b74de;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;color:#111;line-height:1.4}
+    header{background:#fff;border-bottom:1px solid #eee;padding:12px 18px;position:sticky;top:0;z-index:30}
+    .container{max-width:1100px;margin:0 auto;padding:16px}
+    nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    a.logo{font-weight:700;color:var(--accent);text-decoration:none;font-size:18px}
+    .navlinks{margin-left:auto;display:flex;gap:10px}
+    .navlinks a{color:#333;text-decoration:none;padding:8px;border-radius:6px}
+    .navlinks a:hover{background:#f3f6fb}
+    .hero{display:grid;grid-template-columns:1fr;gap:14px;padding:28px 0}
+    .card{background:#fff;border:1px solid #f0f0f0;border-radius:10px;padding:14px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .product img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+    .product h4{margin:8px 0 6px;font-size:16px}
+    .price{color:#0b874a;font-weight:700}
+    footer{border-top:1px solid #eee;padding:18px;margin-top:28px;color:#444;background:#fff}
+    .btn{display:inline-block;background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none}
+    form label{display:block;margin-top:8px;font-size:14px}
+    input,textarea,select{width:100%;padding:8px;margin-top:6px;border:1px solid #ddd;border-radius:6px}
+    @media(min-width:800px){.hero{grid-template-columns:1fr 380px}}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <nav>
+      <a class="logo" href="#home">VITALIF SOLUTIONS LTD</a>
+      <div class="navlinks" role="navigation" aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Home (page 1) -->
+    <section id="home" class="hero" aria-labelledby="home-title">
+      <div>
+        <h1 id="home-title">VITALIF SOLUTIONS LIMITED</h1>
+        <p style="color:var(--muted);max-width:70%">Your local Nairobi dealers for ETR machines, Android POS, thermal rolls, printers, laptops, monitors, gaming keyboards & mice, SSD readers, PS4 controllers and all computer accessories.</p>
+        <p><strong>Address:</strong> Rahimtulla Trust Building, 2nd Floor, Room 3, Moi Avenue, Nairobi.</p>
+        <p><strong>Contacts:</strong> 0712248670 / 0791343196 &nbsp; <strong>Email:</strong> vitalif_solution_rm_limited@outlook.com</p>
+        <p><strong>Opening Hours:</strong> Mon - Fri: 9am - 5pm</p>
+        <p><a class="btn" href="#products">Shop Products</a></p>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Quick Services</h3>
+          <ul style="padding-left:18px;margin:8px 0;color:var(--muted)">
+            <li>ETR / ETR setup & support</li>
+            <li>POS terminals (Android)</li>
+            <li>Thermal rolls & paper supplies</li>
+            <li>Repairs & accessories</li>
+          </ul>
+          <p style="margin-top:10px"><a class="btn" href="#contact">Contact Us</a></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Products (page 2) -->
+    <section id="products" class="card" aria-labelledby="products-title" style="margin-top:18px">
+      <h2 id="products-title">Products</h2>
+      <p style="color:var(--muted)">Below are some of our stocked items. Prices are shown in image descriptions below each product. Images are provided by the owner and lazy-loaded for speed.</p>
+      <div class="grid" id="productGrid">
+        <!-- Product 1: Thermal rolls -->
+        <article class="product">
+          <img loading="lazy" src="/mnt/data/58mm by 47mm by 13mm thermal rolls each @ksh50 - Copy.jpg" alt="58mm x 47mm x 13mm Thermal Rolls">
+          <h4>Thermal Paper Rolls (58 x 47 x 13)</h4>
+          <p class="price">See image description: Ksh 50 each</p>
+          <p style="color:var(--muted);font-size:14px">High-quality thermal rolls for POS printers — compatible with most receipt printers and ETR machines.</p>
+        </article>
+
+        <!-- Product 2: Dell Monitor -->
+        <article class="product">
+          <img loading="lazy" src="/mnt/data/dell 24inch monitor @ksh10,000 - Copy.png" alt="Dell 24 inch Monitor">
+          <h4>Dell 24" Monitor</h4>
+          <p class="price">See image description: Ksh 10,000</p>
+          <p style="color:var(--muted);font-size:14px">Full HD 24-inch display, ideal for offices and home setups. Slim bezels and VESA mount ready.</p>
+        </article>
+
+        <!-- Product 3: Gaming keyboard + mouse -->
+        <article class="product">
+          <img loading="lazy" src="/mnt/data/gaming keyboard @ ksh2500.jpg" alt="RGB Gaming Keyboard and Mouse Combo">
+          <h4>Colorful LED Gaming Keyboard & Mouse Combo</h4>
+          <p class="price">See image description: Ksh 2,500</p>
+          <p style="color:var(--muted);font-size:14px">Water-resistant keys, rainbow LED, ergonomic mouse — great value for gamers and casual users.</p>
+        </article>
+
+        <!-- Placeholder entries for additional categories -->
+        <article class="product">
+          <div style="height:180px;display:flex;align-items:center;justify-content:center;background:#fafafa;border-radius:8px;color:var(--muted)">More items (printers, POS, SSD readers, PS4 controllers)</div>
+          <h4>Other Accessories & Devices</h4>
+          <p class="price">Contact for pricing</p>
+          <p style="color:var(--muted);font-size:14px">We stock thermal printers, Android POS terminals, ETR machines, SSD readers, headphones and more — ask us for a quote.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery (page 3) -->
+    <section id="gallery" class="card" style="margin-top:18px">
+      <h2>Gallery</h2>
+      <p style="color:var(--muted)">Product images (click to open full size).</p>
+      <div class="grid">
+        <a href="/mnt/data/58mm by 47mm by 13mm thermal rolls each @ksh50 - Copy.jpg" target="_blank"><img loading="lazy" alt="thermal rolls thumbnail" style="height:140px;object-fit:cover;border-radius:6px" src="/mnt/data/58mm by 47mm by 13mm thermal rolls each @ksh50 - Copy.jpg"></a>
+        <a href="/mnt/data/dell 24inch monitor @ksh10,000 - Copy.png" target="_blank"><img loading="lazy" alt="monitor thumbnail" style="height:140px;object-fit:cover;border-radius:6px" src="/mnt/data/dell 24inch monitor @ksh10,000 - Copy.png"></a>
+        <a href="/mnt/data/gaming keyboard @ ksh2500.jpg" target="_blank"><img loading="lazy" alt="keyboard thumbnail" style="height:140px;object-fit:cover;border-radius:6px" src="/mnt/data/gaming keyboard @ ksh2500.jpg"></a>
+      </div>
+    </section>
+
+    <!-- About (page 4) -->
+    <section id="about" class="card" style="margin-top:18px">
+      <h2>About VITALIF SOLUTIONS LIMITED</h2>
+      <p style="color:var(--muted)">We are a Nairobi-based supplier focused on providing reliable ETR/ETIMS-compliant equipment and all computer accessories to businesses and individuals. Our goal is fast service, genuine products and after-sales support.</p>
+      <h4>Why choose us?</h4>
+      <ul style="color:var(--muted)">
+        <li>Authorized local dealer for POS and ETR devices</li>
+        <li>Genuine thermal rolls and printer supplies</li>
+        <li>Competitive prices and fast support</li>
+      </ul>
+    </section>
+
+    <!-- Contact (page 5) -->
+    <section id="contact" class="card" style="margin-top:18px">
+      <h2>Contact Us</h2>
+      <div class="grid">
+        <div>
+          <p><strong>Address:</strong> Rahimtulla Trust Building, 2nd Floor, Room 3, Moi Avenue, Nairobi.</p>
+          <p><strong>Phone:</strong> 0712248670 / 0791343196</p>
+          <p><strong>Email:</strong> <a href="mailto:vitalif_solution_rm_limited@outlook.com">vitalif_solution_rm_limited@outlook.com</a></p>
+          <p><strong>Hours:</strong> Mon - Fri: 9am - 5pm</p>
+        </div>
+        <div>
+          <form id="contactForm" class="contact-form" onsubmit="handleContact(event)">
+            <label for="name">Your Name</label>
+            <input id="name" name="name" required>
+            <label for="email">Your Email</label>
+            <input id="email" name="email" type="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <button class="btn" type="submit" style="margin-top:10px">Send Message</button>
+            <p id="formMsg" style="color:var(--muted);font-size:13px;margin-top:8px"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>&copy; <span id="year"></span> VITALIF SOLUTIONS LIMITED</div>
+      <div style="color:var(--muted)">Rahimtulla Trust Building, Moi Avenue, Nairobi &nbsp; | &nbsp; 0712248670 / 0791343196</div>
+    </div>
+  </footer>
+
+  <script>
+    // Small JS: set year, contact form handling, simple hash navigation highlighting
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleContact(e){
+      e.preventDefault();
+      const name = e.target.name.value.trim();
+      const email = e.target.email.value.trim();
+      const message = e.target.message.value.trim();
+      // For a static site: submit via mailto fallback
+      const mailto = `mailto:vitalif_solution_rm_limited@outlook.com?subject=${encodeURIComponent('Website contact from ' + name)}&body=${encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+message)}`;
+      // Open user's mail client (best privacy + simplicity)
+      window.location.href = mailto;
+      document.getElementById('formMsg').textContent = 'Opening your email client to send the message...';
+    }
+
+    // Highlight active nav link based on hash
+    function highlight() {
+      const hash = location.hash || '#home';
+      document.querySelectorAll('.navlinks a').forEach(a=>{a.style.fontWeight='';a.style.background=''});
+      const active = document.querySelector('.navlinks a[href="'+hash+'"]');
+      if(active){active.style.fontWeight='700';active.style.background='#f7fbff'}
+      // scroll to section smoothly
+      const el = document.querySelector(hash);
+      if(el){el.scrollIntoView({behavior:'smooth',block:'start'})}
+    }
+    window.addEventListener('hashchange', highlight);
+    window.addEventListener('load', highlight);
+  </script>
+</body>
+</html>
